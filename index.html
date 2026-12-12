@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta data-k charset="utf-8">
+<title data-k>Расписание 5А</title>
+<meta data-k name="claude:search" content="Сайт 5А класса с входом по коду доступа: расписание уроков по дням и на неделю с обратным отсчётом до следующего урока. Тёмная тема в стиле «жидкого стекла». На отдельной странице управления владелец меняет расписание, время уроков, объявление и код доступа.">
+<meta data-k name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link data-k rel="preconnect" href="https://fonts.googleapis.com">
+<link data-k href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style id="css">
+:root{color-scheme:dark;--tx:#f6f6fa;--mu:rgba(255,255,255,.6);--ac:#8b9bff;--ok:#43e6a2;--wr:#ffbe55;--er:#ff8a8a}
+*,*::before,*::after{box-sizing:border-box}
+html{background:#000}
+body{margin:0;min-height:100vh;color:var(--tx);font:500 15px/1.45 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vmax 50vmax at 0% 0%,rgba(75,91,255,.42),transparent 70%),radial-gradient(50vmax 45vmax at 100% 45%,rgba(177,60,255,.3),transparent 70%),radial-gradient(46vmax 40vmax at 25% 105%,rgba(0,194,168,.3),transparent 70%),#000}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.glass{position:relative;background:linear-gradient(140deg,rgba(255,255,255,.14),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.17);border-radius:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 10px 30px rgba(0,0,0,.45)}
+.bl{-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%)}
+.wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:20px 16px 100px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}
+.tr{display:flex;gap:8px}
+h1{font-size:34px;line-height:1;margin:0;letter-spacing:-.035em;font-weight:800}
+h2{font-size:17px;margin:0 0 12px}
+.sub,.meta{color:var(--mu);font-size:14px}
+.pill{padding:9px 16px;border-radius:30px;font-weight:700;font-size:14px;transition:transform .2s}
+.pill:active{transform:scale(.95)}
+.seg{display:grid;grid-template-columns:repeat(2,1fr);padding:5px;border-radius:24px;margin-bottom:16px}
+.seg i{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/2);border-radius:19px;background:linear-gradient(140deg,rgba(255,255,255,.3),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.5);transition:transform .4s cubic-bezier(.3,1.3,.5,1)}
+.seg button{position:relative;padding:10px 0;font-weight:700;color:var(--mu);transition:color .25s}
+.seg button.on{color:var(--tx)}
+.view{animation:in .4s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.hero{padding:22px;margin-bottom:14px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;padding:5px 12px;border-radius:20px;background:rgba(139,155,255,.22);border:1px solid rgba(139,155,255,.4)}
+.tag.live{background:rgba(67,230,162,.2);border-color:rgba(67,230,162,.45)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pu 1.8s ease-out infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(67,230,162,.7)}100%{box-shadow:0 0 0 10px rgba(67,230,162,0)}}
+.big{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin:14px 0 2px}
+.cd{font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1.1;margin-top:14px;color:#c9d1ff}
+.cd.ok{color:#9ff5cf}
+.rm{margin-top:6px;font-size:14px;font-weight:700}
+.rm.unk{color:var(--wr)}
+.notice{padding:14px 18px;margin-bottom:14px;border-radius:22px;border-color:rgba(255,190,85,.5);color:#ffe2ad}
+.chips{display:flex;gap:8px;margin-bottom:12px;overflow-x:auto;padding:2px}
+.chip{flex:1 0 54px;padding:10px 0;border-radius:18px;font-weight:800;color:var(--mu);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:background .25s,color .25s}
+.chip.on{color:#0a0c22;background:linear-gradient(140deg,#fff,#b9c3ff)}
+.chip.td:not(.on){border-color:var(--ac)}
+.les{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:14px 16px;margin-bottom:10px;border-radius:24px;animation:in .4s ease-out both;animation-delay:calc(var(--i)*45ms);transition:transform .25s}
+.les:hover{transform:translateY(-2px)}
+.les.on{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 1.5px var(--ok),0 10px 30px rgba(0,0,0,.45)}
+.no{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font-weight:800;color:#000;background:var(--c)}
+.nm{font-weight:800;font-size:16px}
+.sc{overflow-x:auto;padding:12px}
+table{border-collapse:separate;border-spacing:5px;width:100%;min-width:560px}
+th{color:var(--mu);font-size:13px;padding:4px}
+th.td{color:#fff}
+td{background:rgba(255,255,255,.07);border-radius:12px;padding:9px 8px;font-size:12.5px;font-weight:700;vertical-align:top;border-left:3px solid var(--c)}
+td.e{border-left-color:transparent}
+td.td{background:rgba(139,155,255,.2)}
+td.n{background:none;border:0;color:var(--mu);text-align:center;padding:9px 2px}
+.note{color:var(--mu);text-align:center;padding:30px 10px;font-size:14px}
+input,textarea{width:100%;padding:12px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);min-width:0}
+textarea{min-height:70px;resize:vertical}
+input::placeholder,textarea::placeholder{color:var(--mu)}
+.btn{padding:13px 20px;border-radius:20px;font-weight:800;color:#0a0c22;background:linear-gradient(140deg,#fff,#aab6ff);transition:transform .2s}
+.btn.g{color:var(--tx);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.btn:active{transform:scale(.95)}
+.lg{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;transition:opacity .5s,transform .5s}
+.lg.out{opacity:0;transform:scale(1.06);pointer-events:none}
+.lc{width:100%;max-width:380px;padding:30px 26px;text-align:center;animation:in .6s ease-out both}
+.lc input{margin-top:12px;text-align:center}
+.lc .btn{width:100%;margin-top:16px}
+.err{color:var(--er);font-size:13.5px;min-height:20px;margin-top:10px}
+.shake{animation:sh .4s}
+@keyframes sh{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.card{padding:18px;margin-bottom:14px}
+.r{display:grid;grid-template-columns:28px 1fr 1fr 1fr;gap:8px;margin-bottom:8px;align-items:center}
+.r b,.tm b{color:var(--mu);text-align:center}
+.tm{display:grid;grid-template-columns:28px 1fr 1fr;gap:8px;margin-bottom:8px;align-items:center;max-width:360px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.12)}
+.st{font-weight:700;font-size:14px}.st.ok{color:var(--ok)}.st.er{color:var(--er)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+@media(max-width:600px){h1{font-size:29px}.cd{font-size:38px}.big{font-size:26px}.r{grid-template-columns:28px 1fr}.r input:nth-of-type(n+2){grid-column:2}}
+</style></head>
+<body><div class="bg"></div><div id="root"></div>
+<script type="application/json" id="data">{}</script>
+<script id="code">
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hue=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return `hsl(${h} 85% 68%)`};
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+const mm=s=>{const p=s.split(':');return +p[0]*60+ +p[1]};
+const HEAD=[...document.head.querySelectorAll('[data-k]')].map(e=>e.outerHTML).join('');
+const CSS=$('#css').textContent,CODE=$('#code').textContent;
+const HASH0='ea1986adabf4ecef7acbc965a9c4410dc8f47d87fbf93e5310b850b83d4fb659';
+const R=(n,t,r)=>[n,t,r||''];
+const MA=R('Математика','Сидаравичене Е. М.'),RU=R('Русский язык','Кирюшенко О. Г.'),LI=R('Литература','Кирюшенко О. Г.'),PE=R('Физкультура','Дмитриева В. Ф.'),HI=R('История','Попова Е. А.'),
+ EN=R('Англ. язык','Абдуллаева Ф. (группа 1), Ревазян Е. М. (группа 2)'),
+ TR=R('Труд','Лаптиева Н. Э. (группа 1), Первушин А. Е. (группа 2)','Группа 1: кабинет 101, группа 2: кабинет 100');
+const DEF={t:[['08:00','08:40'],['08:55','09:35'],['09:50','10:30'],['10:45','11:25'],['11:40','12:20'],['12:35','13:15']],notice:'',codeHash:HASH0,d:[
+ [R('Разговоры о важном','Полякова Е. М.','Кабинет 207'),TR,TR,R('Математика','Сидаравичене Е. М.','Кабинет 302'),R('Русский язык','Кирюшенко О. Г.','Кабинет 303'),R('История','Попова Е. А.','Кабинет 211')],
+ [EN,MA,PE,RU,R('Биология (ПИД)','Есаулко А. С.','Кабинет неизвестен'),LI],
+ [RU,MA,R('Ист. просв.','Балбышева В. Б.'),R('География','Полякова Е. М.'),RU,HI],
+ [R('Музыка','Цимбалюк А. В.'),EN,R('ИЗО','Стрелкова А. Б.'),MA,LI,PE],
+ [HI,MA,RU,R('Биология','Григорян Л. М.','Кабинет 105'),LI,PE]]};
+let D=JSON.parse(JSON.stringify(DEF));
+try{const o=JSON.parse($('#data').textContent);if(o&&o.d&&o.t)D={t:o.t,d:o.d,notice:o.notice||'',codeHash:o.codeHash||HASH0}}catch(e){}
+function buildDoc(d){return '<!DOCTYPE html>\n<html lang="ru"><head>'+HEAD+'<style id="css">'+CSS+'</style></head><body><div class="bg"></div><div id="root"></div><script type="application/json" id="data">'+JSON.stringify(d).replace(/</g,'\\u003c')+'<\/script><script id="code">'+CODE+'<\/script></body></html>'}
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+let ART=null,ADM=false;
+async function caps(){try{if(!window.claude)return;ART=await claude.use('artifact');const u=await claude.use('user');ADM=!!(ART&&u&&await u.canEdit())}catch(e){ADM=false}}
+const MN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const DN=['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'];
+const DV=['в понедельник','во вторник','в среду','в четверг','в пятницу'];
+const dur=x=>{const h=Math.floor(x/60),m=x%60;return h?`${h} ч ${m} мин`:`${m} мин`};
+const les=(di,i)=>{const a=D.d[di][i];return a&&a[0]?{n:a[0],t:a[1],r:a[2]}:null};
+const room=l=>l.r?`<div class="rm ${/неизвест/i.test(l.r)?'unk':''}">${esc(l.r)}</div>`:'';
+function clock(){const n=new Date();return{n,dow:(n.getDay()+6)%7,min:n.getHours()*60+n.getMinutes()}}
+function nextL(c){for(let d=0;d<8;d++){const di=(c.dow+d)%7;if(di>4)continue;for(let i=0;i<6;i++){if(!les(di,i))continue;const s=mm(D.t[i][0]),e=mm(D.t[i][1]);if(d===0&&c.min>=e)continue;return{d,di,i,s,e,live:d===0&&c.min>=s}}}return null}
+function hero(){
+ const c=clock(),n=nextL(c);if(!n)return '<div class="meta">Уроков в расписании нет</div>';
+ const l=les(n.di,n.i);let tag,cd;
+ if(n.live){tag='<span class="tag live"><span class="dot"></span>Идёт сейчас</span>';cd=`<div class="cd ok">${dur(n.e-c.min)}</div><div class="meta">до конца урока</div>`}
+ else if(n.d===0){tag='<span class="tag">Следующий урок</span>';cd=`<div class="cd">${dur(n.s-c.min)}</div><div class="meta">до начала, ${D.t[n.i][0]}</div>`}
+ else{tag='<span class="tag">Следующий урок</span>';cd=`<div class="cd" style="font-size:32px">${n.d===1?'завтра':DV[n.di]}</div><div class="meta">начало в ${D.t[n.i][0]}</div>`}
+ return `${tag}<div class="big">${esc(l.n)}</div><div class="meta">${n.i+1}-й урок, ${esc(l.t)}</div>${room(l)}${cd}`}
+function rows(di){
+ const c=clock();let h='';
+ for(let i=0;i<6;i++){const l=les(di,i);if(!l)continue;const on=di===c.dow&&c.min>=mm(D.t[i][0])&&c.min<mm(D.t[i][1]);
+  h+=`<div class="glass les ${on?'on':''}" data-i="${i}" style="--c:${hue(l.n)};--i:${i}"><div class="no">${i+1}</div><div><div class="nm">${esc(l.n)} <span class="meta">${D.t[i][0]}–${D.t[i][1]}</span></div><div class="meta">${esc(l.t)}</div>${room(l)}</div></div>`}
+ return h||'<div class="note">В этот день уроков нет</div>'}
+let S={tab:0,day:0};
+function vTab(){
+ const c=clock(),v=$('#v');
+ if(S.tab===0){const chips=['Пн','Вт','Ср','Чт','Пт'].map((d,i)=>`<button class="chip ${i===S.day?'on':''} ${i===c.dow?'td':''}" data-d="${i}">${d}</button>`).join('');
+  v.innerHTML=`<div class="view">${D.notice?`<div class="glass notice">${esc(D.notice)}</div>`:''}<div class="glass bl hero" id="hero">${hero()}</div><div class="chips">${chips}</div><div id="rows">${rows(S.day)}</div></div>`}
+ else{const head=['Пн','Вт','Ср','Чт','Пт'].map((d,i)=>`<th class="${i===c.dow?'td':''}">${d}</th>`).join('');
+  const body=D.t.map((t,i)=>`<tr><td class="n">${i+1}</td>${[0,1,2,3,4].map(j=>{const l=les(j,i);return l?`<td class="${j===c.dow?'td':''}" style="--c:${hue(l.n)}">${esc(l.n)}${l.r&&/биол/i.test(l.n)?`<div class="meta" style="font-weight:600">${esc(l.r.replace('Кабинет неизвестен','каб. неизвестен').replace('Кабинет ','каб. '))}</div>`:''}</td>`:'<td class="e"></td>'}).join('')}</tr>`).join('');
+  v.innerHTML=`<div class="view glass bl sc"><table><tr><th></th>${head}</tr>${body}</table></div>`}
+ document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',+b.dataset.t===S.tab));$('#seg i').style.transform=`translateX(${S.tab*100}%)`}
+function renderClass(){
+ const c=clock(),n=nextL(c);S.day=c.dow<5?c.dow:(n?n.di:0);S.tab=0;
+ $('#root').innerHTML=`<div class="wrap"><div class="top"><div><h1>Расписание 5А</h1><div class="sub">${DN[c.dow]}, ${c.n.getDate()} ${MN[c.n.getMonth()]}</div></div><div class="tr">${ADM?'<button class="glass bl pill" id="adm">Управление</button>':''}<button class="glass bl pill" id="out">Выйти</button></div></div><div class="glass bl seg" id="seg"><i></i><button data-t="0">Уроки</button><button data-t="1">Неделя</button></div><div id="v"></div></div>`;
+ vTab()}
+function login(){
+ $('#root').innerHTML=`<div class="lg" id="lg"><form class="glass bl lc" id="lf" autocomplete="off"><h1>5А</h1><div class="meta">Введите код доступа класса</div><input id="lp" type="password" placeholder="Код доступа" required><div class="err" id="le" role="alert"></div><button class="btn" type="submit">Войти</button></form></div>`;
+ $('#lf').addEventListener('submit',async e=>{e.preventDefault();let ok=false;try{ok=(await sha($('#lp').value))===D.codeHash}catch(x){}
+  if(!ok){const f=$('#lf');$('#le').textContent='Неверный код доступа. Спросите его у класса.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');return}
+  ls.set('c5a_ok',D.codeHash);$('#lg').classList.add('out');setTimeout(renderClass,450)})}
+let E=null;
+function draw(){
+ $('#dt').innerHTML=['Пн','Вт','Ср','Чт','Пт'].map((d,i)=>`<button class="chip ${i===S.day?'on':''}" data-d="${i}">${d}</button>`).join('');
+ $('#rw').innerHTML=E.d[S.day].map((a,i)=>`<div class="r"><b>${i+1}</b>${['Предмет','Учитель','Кабинет'].map((p,j)=>`<input data-k="d.${S.day}.${i}.${j}" placeholder="${p}" value="${esc(a[j])}" maxlength="120">`).join('')}</div>`).join('');
+ $('#tm').innerHTML=E.t.map((a,i)=>`<div class="tm"><b>${i+1}</b>${[0,1].map(j=>`<input data-k="t.${i}.${j}" value="${esc(a[j])}" placeholder="08:00" maxlength="5">`).join('')}</div>`).join('');
+ $('#nt').value=E.notice}
+function renderAdmin(){
+ if(!ADM){$('#root').innerHTML=`<div class="lg"><div class="glass bl lc"><h1>Управление</h1><p class="meta">Эта страница доступна только владельцу сайта. Откройте её в своём аккаунте Claude.</p><button class="btn" id="back">К сайту</button></div></div>`;return}
+ E=JSON.parse(JSON.stringify(D));E.t=E.t.map(a=>a.slice());S.day=0;
+ $('#root').innerHTML=`<div class="wrap"><div class="top"><div><h1>Управление</h1><div class="sub">Правки увидят все после «Опубликовать»</div></div><button class="glass bl pill" id="back">К сайту</button></div>
+ <div class="glass bl card"><h2>Расписание уроков</h2><p class="meta" style="margin-top:-6px">Пустой предмет означает, что урока нет.</p><div class="chips" id="dt"></div><div id="rw"></div></div>
+ <div class="glass bl card"><h2>Время уроков</h2><div id="tm"></div></div>
+ <div class="glass bl card"><h2>Объявление для класса</h2><textarea id="nt" data-k="notice" placeholder="Например: в четверг родительское собрание в 18:00. Пусто — объявление скрыто."></textarea></div>
+ <div class="glass bl card"><h2>Код доступа</h2><input id="nc" placeholder="Новый код для учеников (пусто — не менять)"><p class="meta">После смены кода всем ученикам придётся войти заново.</p></div></div>
+ <div class="bar"><button class="btn g" id="rs">Вернуть исходное</button><button class="btn" id="sv">Опубликовать</button><span class="st" id="ss"></span></div>`;draw()}
+const say=(m,c)=>{const e=$('#ss');if(!e)return;e.textContent=m;e.className='st '+(c||'')};
+async function save(){
+ const ok=/^\d{1,2}:\d{2}$/;for(const [a,b] of E.t){if(!ok.test(a)||!ok.test(b)||mm(a)>=mm(b)){say('Проверьте время: формат 08:00, начало раньше конца','er');return}}
+ const code=$('#nc').value.trim();if(code)E.codeHash=await sha(code);
+ say('Публикуем…');
+ try{await ART.publish(buildDoc({t:E.t,d:E.d,notice:E.notice.trim(),codeHash:E.codeHash}));say('Опубликовано','ok')}
+ catch(e){say(e&&e.code==='not_writer'?'Нет прав на изменение':'Не удалось опубликовать. Попробуйте ещё раз','er')}}
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k||!E)return;const p=k.split('.');
+ if(p[0]==='d')E.d[p[1]][p[2]][p[3]]=e.target.value;else if(p[0]==='t')E.t[p[1]][p[2]]=e.target.value.trim();else E.notice=e.target.value});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.classList.contains('chip')){S.day=+b.dataset.d;if(E&&$('#rw'))draw();else{document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));$('#rows').innerHTML=rows(S.day)}}
+ else if(b.parentNode.id==='seg'){S.tab=+b.dataset.t;vTab()}
+ else if(b.id==='out'){ls.del('c5a_ok');location.reload()}
+ else if(b.id==='adm')location.hash='admin';
+ else if(b.id==='back')location.hash='';
+ else if(b.id==='sv')save();
+ else if(b.id==='rs'&&confirm('Вернуть исходное расписание? Несохранённые правки пропадут.')){const h=E.codeHash;E=JSON.parse(JSON.stringify(DEF));E.codeHash=h;draw();say('Исходное загружено. Нажмите «Опубликовать»')}});
+async function route(){
+ E=null;
+ if(location.hash==='#admin')return renderAdmin();
+ if(ADM||ls.get('c5a_ok')===D.codeHash)renderClass();else login()}
+window.addEventListener('hashchange',route);
+setInterval(()=>{if(S.tab!==0||document.hidden)return;const h=$('#hero');if(!h)return;h.innerHTML=hero();const c=clock();document.querySelectorAll('.les').forEach(r=>{const i=+r.dataset.i;r.classList.toggle('on',S.day===c.dow&&c.min>=mm(D.t[i][0])&&c.min<mm(D.t[i][1]))})},30000);
+route();caps().then(()=>{if(ADM)route()});
+</script></body></html>
