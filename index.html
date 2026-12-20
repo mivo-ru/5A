@@ -1,5 +1,15 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta data-k="" charset="utf-8"><title data-k="">Расписание 5А</title><meta data-k="" name="claude:search" content="Сайт 5А класса с входом по коду доступа: расписание уроков по дням и на неделю с обратным отсчётом до следующего урока, домашние задания, события и замены. Два оформления: стекло и современный минимализм с градиентами. Админы класса меняют всё на отдельной странице управления."><meta data-k="" name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta data-k="" name="theme-color" content="#000000"><link data-k="" rel="manifest" href="manifest.webmanifest"><meta data-k="" name="mobile-web-app-capable" content="yes"><link data-k="" rel="preconnect" href="https://fonts.googleapis.com"><link data-k="" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"><style id="css">
+<html lang="ru"><head>
+<meta data-k charset="utf-8">
+<title data-k>Расписание 5А</title>
+<meta data-k name="claude:search" content="Сайт 5А класса с входом по коду доступа: расписание уроков по дням и на неделю с обратным отсчётом до следующего урока, домашние задания, события и замены. Два оформления: стекло и современный минимализм с градиентами. Админы класса меняют всё на отдельной странице управления.">
+<meta data-k name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta data-k name="theme-color" content="#000000">
+<link data-k rel="manifest" href="manifest.webmanifest">
+<meta data-k name="mobile-web-app-capable" content="yes">
+<link data-k rel="preconnect" href="https://fonts.googleapis.com">
+<link data-k href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;700;800&family=Rubik:wght@600;800&family=Nunito:wght@500;700;800&family=Playfair+Display:wght@600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style id="css">
 :root{color-scheme:dark;--tx:#f5f5f7;--mu:rgba(255,255,255,.58);--ac:#8b9bff;--ac2:#b9c3ff;--g2:#b9c3ff;--ok:#43e6a2;--wr:#ffbe55;--er:#ff7b7b;--sf:linear-gradient(140deg,rgba(255,255,255,.14),rgba(255,255,255,.05));--bd:rgba(255,255,255,.16);--rad:26px;--sh:inset 0 1px 0 rgba(255,255,255,.35),0 10px 30px rgba(0,0,0,.45);--hl:linear-gradient(140deg,#fff,var(--ac2));--btn:linear-gradient(140deg,#fff,var(--ac));--in:rgba(255,255,255,.08);--fs:1}
 .t2{--sf:#0e0e11;--bd:rgba(255,255,255,.09);--rad:22px;--sh:none;--hl:#fff;--btn:linear-gradient(120deg,var(--ac),var(--g2));--in:#0e0e11}
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -118,6 +128,139 @@ input::placeholder,textarea::placeholder{color:var(--mu)}
 .yo{font-size:28px;font-weight:800;letter-spacing:-.03em}
 @keyframes pop{from{transform:scale(.9);opacity:0}}
 .cd.hot{color:#ff9a9a}.t2 .cd.hot{background:none;-webkit-text-fill-color:#ff9a9a;color:#ff9a9a}
+.opt.tl{flex-wrap:wrap}.opt.tl button{flex:1 0 30%}
+.lt{color-scheme:light;--tx:var(--ink);--mu:color-mix(in srgb,var(--ink) 62%,transparent);--sf:#fff;--bd:var(--ink);--in:#fff;--er:#c11;--wr:#a55b00;--hl:var(--ac);--btn:var(--ac);--sh:var(--shd);background:var(--pg)}
+.lt .bg{background:var(--pg)}
+.lt .bl{-webkit-backdrop-filter:none;backdrop-filter:none}
+.lt .glass{border-width:var(--bw)}
+.lt .nav{background:#fff;border:var(--bw) solid var(--ink);box-shadow:var(--shd);border-radius:var(--rad)}
+.lt .nav i{opacity:1;border:var(--bw) solid var(--ink);border-radius:calc(var(--rad) - 6px);background:var(--ac)}
+.lt .nav button.on{color:var(--ink)}
+.lt .hero{background:var(--ac)}
+.lt .hero .meta{color:color-mix(in srgb,var(--ink) 72%,transparent)}
+.lt .cd{color:var(--ink);font-weight:800}.lt .cd.ok{color:var(--ink)}.lt .cd.hot{color:#d11}
+.lt .tag{background:#fff;border:var(--bw) solid var(--ink);color:var(--ink);border-radius:99px;font-weight:700}
+.lt .tag.live{background:#8ff07a;color:var(--ink)}
+.lt .yay{background:#fff;border:var(--bw) solid var(--ink);box-shadow:var(--shd);color:var(--ink)}
+.lt .notice,.lt .sbn{background:#ffe27a;color:var(--ink);border:var(--bw) solid var(--ink)}
+.lt .hwl{background:color-mix(in srgb,var(--ink) 6%,#fff);border:1px solid color-mix(in srgb,var(--ink) 40%,transparent)}
+.lt .rm.unk{color:#a55b00}
+.lt .chip{background:#fff;border:var(--bw) solid var(--ink);color:var(--ink);border-radius:var(--rs)}
+.lt .chip.on{background:var(--ac);color:var(--ink);border-color:var(--ink);box-shadow:var(--shd)}
+.lt .chip.td:not(.on){box-shadow:inset 0 -4px 0 var(--ac)}
+.lt .les:hover{transform:translate(-1px,-1px)}
+.lt .les.on{box-shadow:var(--shd),0 0 0 3px var(--ac)}
+.lt .no{border:var(--bw) solid var(--ink);border-radius:var(--rs);color:var(--ink);background:var(--c)}
+.lt td{background:#fff;border:1px solid color-mix(in srgb,var(--ink) 50%,transparent);border-left:5px solid var(--c);border-radius:var(--rs)}
+.lt td.e{border-color:transparent;background:none}
+.lt td.td{background:var(--ac)}
+.lt td.n{border:0;background:none}
+.lt th.td{color:var(--ink)}
+.lt input,.lt textarea,.lt select{background:#fff;border:var(--bw) solid var(--ink);border-radius:var(--rs);color:var(--ink)}
+.lt select option{background:#fff;color:var(--ink)}
+.lt input::placeholder,.lt textarea::placeholder{color:color-mix(in srgb,var(--ink) 50%,transparent)}
+.lt .btn{background:var(--ac);color:var(--ink);border:var(--bw) solid var(--ink);box-shadow:var(--shd);border-radius:var(--rs)}
+.lt .btn:active{transform:translate(2px,2px)}
+.lt .btn.g{background:#fff;color:var(--ink)}
+.lt .btn.d{background:#ffd0d0;color:#900}
+.lt .av{border:var(--bw) solid var(--ink);background:var(--ac);color:var(--ink)}
+.lt .role{background:#fff;border:var(--bw) solid var(--ink);color:var(--ink)}
+.lt .role.a{background:#8ff07a}
+.lt .lk{background:#fff;border:var(--bw) solid var(--ink);color:var(--ink);border-radius:var(--rs)}
+.lt .opt button{background:#fff;border:var(--bw) solid var(--ink);color:var(--ink);border-radius:var(--rs)}
+.lt .opt button.on{background:var(--ac);color:var(--ink)}
+.lt .tgb{background:#fff;border:var(--bw) solid var(--ink)}
+.lt .tgb::after{background:var(--ink)}
+.lt .tgb.on{background:var(--ac)}.lt .tgb.on::after{background:var(--ink)}
+.lt .sw button{border:var(--bw) solid var(--ink)}
+.lt .sw button.on{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink)}
+.lt .hw i{border-color:var(--ink)}.lt .hw.done i::after{border-color:var(--ink)}
+.lt .cdn{color:var(--ink);background:var(--ac);padding:4px 10px;border-radius:99px;border:var(--bw) solid var(--ink)}
+.lt .plate{border:var(--bw) solid var(--ink)}
+.lt .lg{background:color-mix(in srgb,var(--pg) 70%,transparent)}
+.lt .err{color:#c11}
+.lt .toast{background:var(--ink);color:#fff}
+.lt .atabs{background:linear-gradient(var(--pg) 70%,transparent)}
+.lt .bar{background:#fff;border-top:var(--bw) solid var(--ink)}
+.lt .x{background:#ffd0d0;color:#900;border:var(--bw) solid var(--ink);border-radius:var(--rs)}
+.lt .st.ok{color:#0a7a3a}.lt .st.er{color:#c11}.lt .st.dy{color:#a55b00}
+.lt .dd{border:1.5px solid var(--ink)}
+.t3{--ink:#111;--bw:2px;--shd:4px 4px 0 #111;--rad:18px;--rs:12px;--pg:#f3efe6}
+.t3 body{font-family:Inter,Manrope,sans-serif}
+.t3 .bg{background:radial-gradient(rgba(17,17,17,.13) 1px,transparent 1.2px) 0 0/18px 18px,#f3efe6}
+.t3 h1,.t3 h2,.t3 .big,.t3 .nm,.t3 .yo,.t3 .cd{font-family:Rubik,Inter,sans-serif}
+.t3 h1{font-weight:800;letter-spacing:-.03em;font-size:34px}
+.t3 .cd{font-size:clamp(44px,13vw,68px)}
+.t6{--ink:#2d2650;--bw:1px;--shd:0 10px 28px rgba(92,70,170,.16);--rad:28px;--rs:16px;--pg:#f4efff;--bd:rgba(45,38,80,.1)}
+.t6 body{font-family:Nunito,Inter,sans-serif}
+.t6 .bg{background:radial-gradient(55vmax 45vmax at 0% 0%,#ffd9ec,transparent 65%),radial-gradient(55vmax 45vmax at 100% 100%,#cfe8ff,transparent 65%),#f4efff}
+.t6 h1,.t6 h2,.t6 .big,.t6 .nm,.t6 .cd,.t6 .yo{font-family:Nunito,Inter,sans-serif;font-weight:800}
+.t6 .glass,.t6 .nav,.t6 .chip,.t6 .opt button,.t6 input,.t6 textarea,.t6 select,.t6 .no,.t6 .role,.t6 .tag,.t6 .lk,.t6 .tgb,.t6 .btn.g,.t6 .x,.t6 .cdn,.t6 .av,.t6 .yay{border-color:rgba(45,38,80,.12)}
+.t6 .btn{border-color:transparent;border-radius:99px;box-shadow:0 6px 16px color-mix(in srgb,var(--ac) 50%,transparent)}
+.t6 .btn.g{box-shadow:none;border-color:rgba(45,38,80,.15)}
+.t6 .chip{border-radius:99px}
+.t6 .nav{border-radius:30px}.t6 .nav i{border:0;border-radius:24px}
+.t6 .hero{background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 80%,#fff),color-mix(in srgb,var(--ac2) 70%,#fff))}
+.t7{--ink:#141414;--bw:1px;--shd:none;--rad:4px;--rs:2px;--pg:#faf7f0}
+.t7 h1,.t7 h2,.t7 .big,.t7 .nm,.t7 .yo,.t7 .cd{font-family:"Playfair Display",Georgia,serif;font-weight:800;letter-spacing:-.01em}
+.t7 h1{font-size:38px;border-bottom:3px double #141414;padding-bottom:8px}
+.t7 .top{align-items:flex-end}
+.t7 .hero{background:#fff;border-top:4px solid var(--ac)}
+.t7 .cd{color:var(--ac)}.t7 .cd.ok{color:#15803d}
+.t7 .btn{background:#141414;color:#fff}
+.t7 .btn.g{background:#fff;color:#141414}
+.t7 .chip.on,.t7 .opt button.on{background:#141414;color:#fff;border-color:#141414}
+.t7 .nav{border-radius:6px}.t7 .nav i{background:#141414;border-radius:3px}.t7 .nav button.on{color:#fff}
+.t7 .tgb.on{background:#141414}.t7 .tgb.on::after{background:#fff}
+.t7 td.td{background:color-mix(in srgb,var(--ac) 16%,#fff)}
+.t7 .cdn,.t7 .av{background:var(--ac);color:#fff}
+.t7 .les.on{box-shadow:0 0 0 2px var(--ac)}
+.t4{--sf:#0b0b0b;--bd:color-mix(in srgb,var(--ac) 28%,transparent);--rad:16px;--sh:none;--hl:var(--ac);--btn:var(--ac);--in:#0b0b0b}
+.t4 .bg{background:#000}
+.t4 .bl{-webkit-backdrop-filter:none;backdrop-filter:none}
+.t4 h1,.t4 h2,.t4 .big,.t4 .nm,.t4 .cd,.t4 .yo{font-weight:800;letter-spacing:-.04em}
+.t4 .hero{border-color:var(--ac)}
+.t4 .cd{color:var(--ac)}.t4 .cd.ok{color:#fff}.t4 .cd.hot{color:#ff7b7b}
+.t4 .tag{background:transparent;border:1px solid var(--ac);color:var(--ac)}
+.t4 .tag.live{background:var(--ac);color:#000}
+.t4 .yay{background:var(--ac);color:#000}
+.t4 .chip{border-radius:12px;background:#0b0b0b;border:1px solid var(--bd)}
+.t4 .chip.on{background:var(--ac);color:#000;border-color:var(--ac)}
+.t4 .nav{background:#0b0b0b;border:1px solid var(--ac)}
+.t4 .nav i{opacity:1;background:var(--ac)}.t4 .nav button.on{color:#000}
+.t4 .btn{background:var(--ac);color:#000;border-radius:12px}
+.t4 .btn.g{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.t4 .les.on{box-shadow:0 0 0 1.5px var(--ac)}
+.t4 .no{background:transparent;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 60%,transparent)}
+.t4 .opt button.on{background:var(--ac);color:#000}
+.t4 .tgb.on{background:var(--ac)}
+.t4 .av{background:var(--ac);color:#000}
+.t4 td.td{background:color-mix(in srgb,var(--ac) 22%,#0b0b0b)}
+.t4 .cdn{color:var(--ac)}
+.t5{--tx:#c8ffd4;--mu:rgba(150,255,175,.6);--sf:#050805;--bd:color-mix(in srgb,var(--ac) 45%,transparent);--rad:2px;--sh:none;--hl:var(--ac);--btn:var(--ac);--in:#050805}
+.t5 body{font-family:"JetBrains Mono","IBM Plex Mono",ui-monospace,monospace;font-size:14px}
+.t5 .bg{background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),#020402}
+.t5 .bl{-webkit-backdrop-filter:none;backdrop-filter:none}
+.t5 .glass{background:#050805;border:1px dashed color-mix(in srgb,var(--ac) 55%,transparent)}
+.t5 h1,.t5 h2,.t5 .big,.t5 .nm,.t5 .cd,.t5 .yo{font-family:inherit;font-weight:700;letter-spacing:0}
+.t5 h1::before{content:"> ";color:var(--ac)}
+.t5 h1::after{content:"_";color:var(--ac);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.t5 .cd{color:var(--ac);text-shadow:0 0 14px color-mix(in srgb,var(--ac) 55%,transparent)}
+.t5 .cd.ok{color:#fff}.t5 .cd.hot{color:#ff6b6b}
+.t5 .tag,.t5 .yay{background:transparent;border:1px solid var(--ac);color:var(--ac)}
+.t5 .tag.live{background:var(--ac);color:#000}
+.t5 .chip,.t5 .btn,.t5 .pill,.t5 input,.t5 textarea,.t5 select,.t5 .opt button,.t5 .lk,.t5 .nav,.t5 .nav i,.t5 .no,.t5 .les,.t5 td,.t5 .role,.t5 .x,.t5 .cdn,.t5 .tgb,.t5 .tgb::after,.t5 .av,.t5 .sw button,.t5 .toast,.t5 .notice,.t5 .sbn,.t5 .hwl,.t5 .tag,.t5 .yay{border-radius:2px}
+.t5 .btn{background:var(--ac);color:#000;font-weight:700}
+.t5 .btn.g{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.t5 .chip.on,.t5 .opt button.on{background:var(--ac);color:#000}
+.t5 .nav{background:#050805;border:1px solid var(--ac)}
+.t5 .nav i{opacity:1;background:var(--ac)}.t5 .nav button.on{color:#000}
+.t5 .les.on{box-shadow:0 0 0 1px var(--ac)}
+.t5 .no{background:transparent;color:var(--c);border:1px solid var(--c)}
+.t5 .tgb.on{background:var(--ac)}
+.t5 td.td{background:color-mix(in srgb,var(--ac) 20%,#050805)}
+.t5 .av{background:var(--ac);color:#000}
 .plate{display:block;width:100%;text-align:left;padding:16px 18px;margin-bottom:12px;border-color:color-mix(in srgb,var(--ac) 55%,transparent)}
 .plate b{display:block;font-size:17px}
 .foot{display:flex;justify-content:center;margin-top:22px}
@@ -151,7 +294,10 @@ input::placeholder,textarea::placeholder{color:var(--mu)}
 @media(max-width:700px){.bl{-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media(max-width:420px){h1,.t2 h1{font-size:28px}.row2{grid-template-columns:1fr}}
-</style></head><body><div class="bg"></div><div id="root"></div><script type="application/json" id="data">{"t":[["08:00","08:40"],["08:55","09:35"],["09:50","10:30"],["10:45","11:25"],["11:40","12:20"],["12:35","13:15"]],"d":[[["Разговоры о важном","Полякова Е. М.","Кабинет 207"],["Труд","Лаптиева Н. Э. (группа 1), Первушин А. Е. (группа 2)","Группа 1: кабинет 101, группа 2: кабинет 100"],["Труд","Лаптиева Н. Э. (группа 1), Первушин А. Е. (группа 2)","Группа 1: кабинет 101, группа 2: кабинет 100"],["Математика","Сидаравичене Е. М.","Кабинет 302"],["Русский язык","Кирюшенко О. Г.","Кабинет 303"],["История","Попова Е. А.","Кабинет 211"]],[["Англ. язык","Абдуллаева Ф. (группа 1), Ревазян Е. М. (группа 2)","209,314"],["Математика","Сидаравичене Е. М.","302"],["Физкультура","Дмитриева В. Ф.","Малый споротзал"],["Русский язык","Кирюшенко О. Г.","303"],["Литература","Кирюшенко О. Г.","303"],["","",""]],[["Русский язык","Кирюшенко О. Г.","303"],["Русский язык","Кирюшенко О. Г.","303"],["Ист. просв.","Балбышева В. Б.","301"],["География","Полякова Е. М.","207"],["История","Попова Е.А","211"],["","",""]],[["Музыка","Цимбалюк А. В.",""],["Англ. язык","Абдуллаева Ф. (группа 1), Ревазян Е. М. (группа 2)",""],["ИЗО","Стрелкова А. Б.",""],["Математика","Сидаравичене Е. М.",""],["Литература","Кирюшенко О. Г.",""],["Физкультура","Дмитриева В. Ф.",""]],[["История","Попова Е. А.","211"],["Математика","Сидаравичене Е. М.","302"],["Русский язык","Кирюшенко О. Г.","303"],["Биология","Григорян Л. М.","Кабинет 105"],["Литература","Кирюшенко О. Г.","303"],["Физкультура","Дмитриева В. Ф.","Большой спортзал "]]],"notice":"","codeHash":"ea1986adabf4ecef7acbc965a9c4410dc8f47d87fbf93e5310b850b83d4fb659","adminHash":"482ca8f233186efc91276be7ad721f0ce8b382297c8cd95c49b2f56290474c77","links":[],"hw":[],"ev":[],"sb":[],"form":{"u":"","s":"","d":"","t":"","csv":""},"hwHash":"ccba3360ba32fb5954c2d068ad2c5308a3e7d121dcabe68786c206794827e5f6","title":"5А","at":1797758076530,"days":{"2026-12-21":{"rows":[["Разговоры о важном","Полякова Е.М.","Кабинет 207"],["Труд","Лаптиева Н.Э. (группа 1), Первушин А.Е. (группа 2)","Группа 1: кабинет 101 (1), группа 2: кабинет 100"],["Труд","Лаптиева Н.Э. (группа 1), Первушин А.Е. (группа 2)","Группа 1: кабинет 101 (1), группа 2: кабинет 100"],["Математика","Сидаравичене Е.М.","Кабинет 302"],["Русский язык","Кирюшенко О.Г.","Кабинет 303"],["История","Попова Е.А.","Кабинет 211"]],"cls":"5А","at":1797757869025,"f":"ученики_21.12.pdf"}},"off":[{"id":"mxvmoxve1oss","d":"2026-12-25","t":"зимние каникулы"},{"id":"mxvmoxvf6gv4","d":"2026-12-26","t":"зимние каникулы"},{"id":"mxvmoxvfb0xe","d":"2026-12-27","t":"зимние каникулы"},{"id":"mxvmoxvfib6e","d":"2026-12-28","t":"зимние каникулы"},{"id":"mxvmoxvf3m8c","d":"2026-12-29","t":"зимние каникулы"},{"id":"mxvmoxvfqx3e","d":"2026-12-30","t":"зимние каникулы"},{"id":"mxvmoxvff593","d":"2026-12-31","t":"зимние каникулы"},{"id":"mxvmoxvfhv6b","d":"2027-01-01","t":"зимние каникулы"},{"id":"mxvmoxvfdt0w","d":"2027-01-02","t":"зимние каникулы"},{"id":"mxvmoxvf78hz","d":"2027-01-03","t":"зимние каникулы"},{"id":"mxvmoxvfsfo6","d":"2027-01-04","t":"зимние каникулы"},{"id":"mxvmoxvfcjt8","d":"2027-01-05","t":"зимние каникулы"},{"id":"mxvmoxvf3512","d":"2027-01-06","t":"зимние каникулы"},{"id":"mxvmoxvfgpvt","d":"2027-01-07","t":"зимние каникулы"}],"ntfy":{"topic":"","auto":0}}</script><script id="code">
+</style></head>
+<body><div class="bg"></div><div id="root"></div>
+<script type="application/json" id="data">{"t":[["08:00","08:40"],["08:55","09:35"],["09:50","10:30"],["10:45","11:25"],["11:40","12:20"],["12:35","13:15"]],"d":[[["Разговоры о важном","Полякова Е. М.","Кабинет 207"],["Труд","Лаптиева Н. Э. (группа 1), Первушин А. Е. (группа 2)","Группа 1: кабинет 101, группа 2: кабинет 100"],["Труд","Лаптиева Н. Э. (группа 1), Первушин А. Е. (группа 2)","Группа 1: кабинет 101, группа 2: кабинет 100"],["Математика","Сидаравичене Е. М.","Кабинет 302"],["Русский язык","Кирюшенко О. Г.","Кабинет 303"],["История","Попова Е. А.","Кабинет 211"]],[["Англ. язык","Абдуллаева Ф. (группа 1), Ревазян Е. М. (группа 2)","209,314"],["Математика","Сидаравичене Е. М.","302"],["Физкультура","Дмитриева В. Ф.","Малый споротзал"],["Русский язык","Кирюшенко О. Г.","303"],["Литература","Кирюшенко О. Г.","303"],["","",""]],[["Русский язык","Кирюшенко О. Г.","303"],["Русский язык","Кирюшенко О. Г.","303"],["Ист. просв.","Балбышева В. Б.","301"],["География","Полякова Е. М.","207"],["История","Попова Е.А","211"],["","",""]],[["Музыка","Цимбалюк А. В.",""],["Англ. язык","Абдуллаева Ф. (группа 1), Ревазян Е. М. (группа 2)",""],["ИЗО","Стрелкова А. Б.",""],["Математика","Сидаравичене Е. М.",""],["Литература","Кирюшенко О. Г.",""],["Физкультура","Дмитриева В. Ф.",""]],[["История","Попова Е. А.","211"],["Математика","Сидаравичене Е. М.","302"],["Русский язык","Кирюшенко О. Г.","303"],["Биология","Григорян Л. М.","Кабинет 105"],["Литература","Кирюшенко О. Г.","303"],["Физкультура","Дмитриева В. Ф.","Большой спортзал "]]],"notice":"","codeHash":"ea1986adabf4ecef7acbc965a9c4410dc8f47d87fbf93e5310b850b83d4fb659","adminHash":"482ca8f233186efc91276be7ad721f0ce8b382297c8cd95c49b2f56290474c77","links":[],"hw":[],"ev":[],"sb":[],"form":{"u":"","s":"","d":"","t":"","csv":""},"hwHash":"ccba3360ba32fb5954c2d068ad2c5308a3e7d121dcabe68786c206794827e5f6","title":"5А","at":1797758076530,"days":{"2026-12-21":{"rows":[["Разговоры о важном","Полякова Е.М.","Кабинет 207"],["Труд","Лаптиева Н.Э. (группа 1), Первушин А.Е. (группа 2)","Группа 1: кабинет 101 (1), группа 2: кабинет 100"],["Труд","Лаптиева Н.Э. (группа 1), Первушин А.Е. (группа 2)","Группа 1: кабинет 101 (1), группа 2: кабинет 100"],["Математика","Сидаравичене Е.М.","Кабинет 302"],["Русский язык","Кирюшенко О.Г.","Кабинет 303"],["История","Попова Е.А.","Кабинет 211"]],"cls":"5А","at":1797757869025,"f":"ученики_21.12.pdf"}},"off":[{"id":"mxvmoxve1oss","d":"2026-12-25","t":"зимние каникулы"},{"id":"mxvmoxvf6gv4","d":"2026-12-26","t":"зимние каникулы"},{"id":"mxvmoxvfb0xe","d":"2026-12-27","t":"зимние каникулы"},{"id":"mxvmoxvfib6e","d":"2026-12-28","t":"зимние каникулы"},{"id":"mxvmoxvf3m8c","d":"2026-12-29","t":"зимние каникулы"},{"id":"mxvmoxvfqx3e","d":"2026-12-30","t":"зимние каникулы"},{"id":"mxvmoxvff593","d":"2026-12-31","t":"зимние каникулы"},{"id":"mxvmoxvfhv6b","d":"2027-01-01","t":"зимние каникулы"},{"id":"mxvmoxvfdt0w","d":"2027-01-02","t":"зимние каникулы"},{"id":"mxvmoxvf78hz","d":"2027-01-03","t":"зимние каникулы"},{"id":"mxvmoxvfsfo6","d":"2027-01-04","t":"зимние каникулы"},{"id":"mxvmoxvfcjt8","d":"2027-01-05","t":"зимние каникулы"},{"id":"mxvmoxvf3512","d":"2027-01-06","t":"зимние каникулы"},{"id":"mxvmoxvfgpvt","d":"2027-01-07","t":"зимние каникулы"}],"ntfy":{"topic":"","auto":0}}</script>
+<script id="code">
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hue=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return `hsl(${h} 85% 68%)`};
@@ -188,7 +334,13 @@ const jget=(k,f)=>{try{return JSON.parse(ls.get(k)||'')||f}catch(e){return f}};
 const SET=Object.assign({fs:1,an:1,th:1,ai:0},jget('c5a_set',{}));
 const ACS=[['#8b9bff','#b9c3ff'],['#43e6a2','#b6f5d8'],['#ff8fb1','#ffd0df'],['#ffbe55','#ffe2ad'],['#5fd3ff','#c2edff']];
 const ACS2=[['#ff5f6d','#ffd0a8','#ffc371'],['#4facfe','#b9dcff','#7b61ff'],['#f857a6','#ffc0dc','#ff9966'],['#38ef7d','#b8f7d2','#11998e'],['#ffffff','#e5e5e5','#9a9a9a']];
-function applySet(){const r=document.documentElement,a=(SET.th===2?ACS2:ACS)[SET.ai]||ACS[0];r.style.setProperty('--ac',a[0]);r.style.setProperty('--ac2',a[1]);r.style.setProperty('--g2',a[2]||a[1]);r.style.setProperty('--fs',SET.fs);r.classList.toggle('t2',SET.th===2);r.classList.toggle('noan',!SET.an);ls.set('c5a_set',JSON.stringify(SET))}
+const ACS3=[['#ffd23f','#fff0a8'],['#ff7bb0','#ffc4dc'],['#6ec1ff','#c4e6ff'],['#8ff07a','#d3fac9'],['#ff9a5c','#ffd3b8']];
+const ACS4=[['#b6f23a','#dcff8a'],['#5eead4','#b6f5ec'],['#facc15','#fde68a'],['#fb923c','#fdc9a0'],['#ffffff','#e5e5e5']];
+const ACS5=[['#33ff66','#a8ffbf'],['#ffb000','#ffdb80'],['#3df5ff','#b0fbff'],['#ff6bd6','#ffb8ee'],['#ffffff','#e0e0e0']];
+const ACS6=[['#c7b8ff','#e6deff'],['#ffb3d1','#ffd9e8'],['#a9dcff','#d4eeff'],['#b5f0cf','#daf8e7'],['#ffd59e','#ffebcc']];
+const ACS7=[['#d62828','#f4a3a3'],['#1d4ed8','#a8bdf5'],['#15803d','#a6dcb9'],['#c2410c','#f0b79c'],['#6d28d9','#c9b3f0']];
+const acsOf=()=>({1:ACS,2:ACS2,3:ACS3,4:ACS4,5:ACS5,6:ACS6,7:ACS7})[SET.th]||ACS;
+function applySet(){const r=document.documentElement,a=acsOf()[SET.ai]||ACS[0];r.style.setProperty('--ac',a[0]);r.style.setProperty('--ac2',a[1]);r.style.setProperty('--g2',a[2]||a[1]);r.style.setProperty('--fs',SET.fs);for(let k=2;k<=7;k++)r.classList.toggle('t'+k,SET.th===k);r.classList.toggle('lt',[3,6,7].includes(SET.th));r.classList.toggle('noan',!SET.an);ls.set('c5a_set',JSON.stringify(SET))}
 applySet();
 const NS=Object.assign({on:0,pre:5,end:5,chg:1},jget('c5a_ns',{}));
 const saveNS=()=>ls.set('c5a_ns',JSON.stringify(NS));
@@ -275,10 +427,10 @@ function vHw(){
 function vProf(){
  const nm=ls.get('c5a_name')||'',a=isAdm();
  const lk=D.links.filter(x=>/^https:\/\//.test(x[1]||'')).map(x=>`<a class="lk" href="${esc(x[1])}" target="_blank" rel="noopener noreferrer"><span>${esc(x[0]||x[1])}</span><span>↗</span></a>`).join('');
- const sw=(SET.th===2?ACS2:ACS).map((x,i)=>`<button data-ai="${i}" class="${SET.ai===i?'on':''}" style="--c:${x[0]};background:linear-gradient(135deg,${x[0]},${x[2]||x[0]})" aria-label="Цвет"></button>`).join('');
- const th=[[1,'Стекло'],[2,'Модерн']].map(o=>`<button data-th="${o[0]}" class="${SET.th===o[0]?'on':''}">${o[1]}</button>`).join('');
+ const sw=acsOf().map((x,i)=>`<button data-ai="${i}" class="${SET.ai===i?'on':''}" style="--c:${x[0]};background:linear-gradient(135deg,${x[0]},${x[2]||x[0]})" aria-label="Цвет"></button>`).join('');
+ const th=[[1,'Стекло'],[2,'Модерн'],[3,'Бумага'],[4,'Салат'],[5,'Терминал'],[6,'Пастель'],[7,'Журнал']].map(o=>`<button data-th="${o[0]}" class="${SET.th===o[0]?'on':''}">${o[1]}</button>`).join('');
  const fs=[[1,'Обычный'],[1.1,'Крупный'],[1.2,'Очень крупный']].map(o=>`<button data-fs="${o[0]}" class="${SET.fs===o[0]?'on':''}">${o[1]}</button>`).join('');
- return `<div class="view"><div class="glass card pf"><div class="av">${esc((nm||'У')[0].toUpperCase())}</div><div class="role ${a?'a':''}">${a?'Админ класса':'Ученик '+esc(D.title)}</div><div class="meta">Ваше имя</div><input id="pn" value="${esc(nm)}" placeholder="Как вас зовут?" maxlength="20"><button class="btn w" id="sn">Сохранить</button></div>${lk?`<div class="glass card"><h2>Полезные ссылки</h2>${lk}</div>`:''}<div class="glass card"><h2>Настройки</h2><div class="meta">Дизайн</div><div class="opt">${th}</div><div class="meta">Цвет акцента</div><div class="sw">${sw}</div><div class="meta">Размер текста</div><div class="opt">${fs}</div><div class="tg"><div><div style="font-weight:800">Анимации и размытие</div><div class="meta">Выключите, если тормозит</div></div><button class="tgb ${SET.an?'on':''}" id="tga" aria-label="Анимации"></button></div></div>${D.ntfy.topic?`<div class="glass card"><h2>Уведомления на телефон</h2><p class="meta" style="margin-top:0">Приходят даже при закрытом сайте: новое ДЗ, замены, изменения расписания и напоминания об уроках.</p><div class="meta">1. Установите бесплатное приложение ntfy. 2. Нажмите «+» и введите тему: <b>${esc(D.ntfy.topic)}</b></div><div style="height:10px"></div><a class="lk" href="https://ntfy.sh/${esc(D.ntfy.topic)}" target="_blank" rel="noopener noreferrer"><span>Открыть тему в ntfy</span><span>↗</span></a><button class="btn g w" id="cptp">Скопировать название темы</button></div>`:''}<div class="glass card"><h2>Уведомления в браузере</h2><div class="tg"><div><div style="font-weight:800">Уведомления на телефоне</div><div class="meta">${NS.on?'Включены':'Выключены'}</div></div><button class="tgb ${NS.on?'on':''}" id="nton" aria-label="Уведомления"></button></div>${NS.on?`<div class="meta" style="margin-top:14px">Напомнить до начала урока</div><div class="opt">${nOpt('pre',NS.pre)}</div><div class="meta">Сообщить, сколько осталось до звонка</div><div class="opt">${nOpt('end',NS.end)}</div><div class="tg"><div><div style="font-weight:800">Об изменениях</div><div class="meta">Новое ДЗ, замены, события</div></div><button class="tgb ${NS.chg?'on':''}" id="ntchg" aria-label="Об изменениях"></button></div>`:''}<p class="meta">Уведомления приходят, пока сайт открыт. SMS сайт отправлять не умеет. Чтобы напоминания приходили и при закрытом сайте, добавьте уроки в календарь телефона.</p><button class="btn g w" id="ics">Добавить уроки в календарь</button></div><div class="glass card"><h2>На главный экран</h2><p class="meta" id="ih" style="margin-top:0">Добавьте сайт на главный экран телефона, чтобы открывать его как приложение.</p><button class="btn w" id="inst">Как добавить</button></div><div class="glass card"><button class="btn g w" id="out2">Выйти</button></div></div>`}
+ return `<div class="view"><div class="glass card pf"><div class="av">${esc((nm||'У')[0].toUpperCase())}</div><div class="role ${a?'a':''}">${a?'Админ класса':'Ученик '+esc(D.title)}</div><div class="meta">Ваше имя</div><input id="pn" value="${esc(nm)}" placeholder="Как вас зовут?" maxlength="20"><button class="btn w" id="sn">Сохранить</button></div>${lk?`<div class="glass card"><h2>Полезные ссылки</h2>${lk}</div>`:''}<div class="glass card"><h2>Настройки</h2><div class="meta">Дизайн</div><div class="opt tl">${th}</div><div class="meta">Цвет акцента</div><div class="sw">${sw}</div><div class="meta">Размер текста</div><div class="opt">${fs}</div><div class="tg"><div><div style="font-weight:800">Анимации и размытие</div><div class="meta">Выключите, если тормозит</div></div><button class="tgb ${SET.an?'on':''}" id="tga" aria-label="Анимации"></button></div></div>${D.ntfy.topic?`<div class="glass card"><h2>Уведомления на телефон</h2><p class="meta" style="margin-top:0">Приходят даже при закрытом сайте: новое ДЗ, замены, изменения расписания и напоминания об уроках.</p><div class="meta">1. Установите бесплатное приложение ntfy. 2. Нажмите «+» и введите тему: <b>${esc(D.ntfy.topic)}</b></div><div style="height:10px"></div><a class="lk" href="https://ntfy.sh/${esc(D.ntfy.topic)}" target="_blank" rel="noopener noreferrer"><span>Открыть тему в ntfy</span><span>↗</span></a><button class="btn g w" id="cptp">Скопировать название темы</button></div>`:''}<div class="glass card"><h2>Уведомления в браузере</h2><div class="tg"><div><div style="font-weight:800">Уведомления на телефоне</div><div class="meta">${NS.on?'Включены':'Выключены'}</div></div><button class="tgb ${NS.on?'on':''}" id="nton" aria-label="Уведомления"></button></div>${NS.on?`<div class="meta" style="margin-top:14px">Напомнить до начала урока</div><div class="opt">${nOpt('pre',NS.pre)}</div><div class="meta">Сообщить, сколько осталось до звонка</div><div class="opt">${nOpt('end',NS.end)}</div><div class="tg"><div><div style="font-weight:800">Об изменениях</div><div class="meta">Новое ДЗ, замены, события</div></div><button class="tgb ${NS.chg?'on':''}" id="ntchg" aria-label="Об изменениях"></button></div>`:''}<p class="meta">Уведомления приходят, пока сайт открыт. SMS сайт отправлять не умеет. Чтобы напоминания приходили и при закрытом сайте, добавьте уроки в календарь телефона.</p><button class="btn g w" id="ics">Добавить уроки в календарь</button></div><div class="glass card"><h2>На главный экран</h2><p class="meta" id="ih" style="margin-top:0">Добавьте сайт на главный экран телефона, чтобы открывать его как приложение.</p><button class="btn w" id="inst">Как добавить</button></div><div class="glass card"><button class="btn g w" id="out2">Выйти</button></div></div>`}
 function vTab(){
  const c=clock(),v=$('#v');
  if(S.tab===0){const chips=['Пн','Вт','Ср','Чт','Пт'].map((d,i)=>{const dt=pd(weekDay(i));return `<button class="chip ${i===S.day?'on':''} ${weekDay(i)===todayS()?'td':''}" data-d="${i}">${d}<small>${dt.getDate()}</small></button>`}).join('');
